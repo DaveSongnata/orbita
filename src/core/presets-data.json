@@ -1,0 +1,53 @@
+[
+  {
+    "id": "manaus",
+    "city": "Manaus",
+    "region": "AM · Brasil",
+    "coordsLabel": "3°07′S 60°01′W",
+    "center": [-60.0205, -3.1225],
+    "zoom": 13.6,
+    "bearing": -28,
+    "pitch": 62,
+    "landmark": { "name": "Teatro Amazonas", "sub": "Largo de São Sebastião · 1896", "pos": [-60.02335, -3.13025] },
+    "depots": [
+      { "name": "HUB Centro", "pos": [-60.0247, -3.1352] },
+      { "name": "CD Distrito", "pos": [-59.9855, -3.1088] }
+    ],
+    "clientCount": 14,
+    "radiusKm": 5.2,
+    "seed": 1896
+  },
+  {
+    "id": "sao-paulo",
+    "city": "São Paulo",
+    "region": "SP · Brasil",
+    "coordsLabel": "23°33′S 46°39′W",
+    "center": [-46.6545, -23.5535],
+    "zoom": 13.5,
+    "bearing": 32,
+    "pitch": 62,
+    "landmark": { "name": "MASP", "sub": "Avenida Paulista · 1968", "pos": [-46.65585, -23.56138] },
+    "depots": [
+      { "name": "HUB Paulista", "pos": [-46.6587, -23.5629] },
+      { "name": "CD Barra Funda", "pos": [-46.6668, -23.5262] }
+    ],
+    "clientCount": 14,
+    "radiusKm": 4.8,
+    "seed": 1554
+  },
+  {
+    "id": "new-york",
+    "city": "New York",
+    "region": "NY · USA",
+    "coordsLabel": "40°42′N 74°00′W",
+    "center": [-74.0035, 40.7135],
+    "zoom": 14.1,
+    "bearing": 24,
+    "pitch": 64,
+    "landmark": { "name": "One World Trade", "sub": "Lower Manhattan · 2014", "pos": [-74.01345, 40.71274] },
+    "depots": [{ "name": "HUB Tribeca", "pos": [-74.0086, 40.7193] }],
+    "clientCount": 12,
+    "radiusKm": 3.2,
+    "seed": 1626
+  }
+]
