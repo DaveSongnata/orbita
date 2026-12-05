@@ -4,6 +4,17 @@
 
 **Roteirizador de entregas com visualização 3D: cadastre o hub, a frota e os pedidos e receba a melhor ordem de entrega para cada veículo, já com o link do Google Maps ou do Waze.**
 
+[![App no ar](https://img.shields.io/badge/app-orbita.souza2.com-c5ff00?style=for-the-badge&labelColor=0b1026)](https://orbita.souza2.com)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-3b82f6?style=for-the-badge&labelColor=0b1026)](LICENSE)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React 19](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![MapLibre GL](https://img.shields.io/badge/MapLibre_GL-396CB2?logo=maplibre&logoColor=white)
+![deck.gl](https://img.shields.io/badge/deck.gl-0b1026)
+![Web Workers](https://img.shields.io/badge/Web_Workers-0b1026)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
 [**Abrir o app**](https://orbita.souza2.com) · [Arquitetura](docs/SYSTEM-DESIGN.md) · [Design system](docs/DESIGN-SYSTEM.md)
 
 ![Cenário de demonstração em Manaus: três veículos, catorze entregas, isócronas de 5, 10 e 15 minutos e as rotas otimizadas](docs/img/demo.png)
@@ -30,9 +41,25 @@ O que sai, para cada veículo:
 
 Tudo roda no navegador, sem cadastro.
 
-| Roteiro por veículo | Tela inicial |
-|---|---|
-| ![Roteiro com horários e botões de Google Maps, Waze e WhatsApp](docs/img/roteiro.png) | ![Tela inicial](docs/img/home.png) |
+### Roteiro por veículo
+
+![Plano próprio em Manaus: dois veículos, sete pedidos e o roteiro do primeiro veículo com horários e botões de Google Maps, Waze e WhatsApp](docs/img/roteiro.png)
+
+### No celular
+
+O app foi pensado para quem monta a rota pelo celular. A gaveta inferior se adapta ao teclado virtual, e o link da rota abre direto no app de navegação.
+
+<p align="center">
+  <img src="docs/img/mobile-3d.png" width="260" alt="Visão 3D do centro de Manaus no celular, com as rotas e os pontos de entrega">
+  &nbsp;
+  <img src="docs/img/mobile-plano.png" width="260" alt="Cadastro de veículos e pedidos no celular">
+  &nbsp;
+  <img src="docs/img/mobile-roteiro.png" width="260" alt="Roteiro do veículo no celular, com horários e botões do Waze">
+</p>
+
+### Tela inicial
+
+![Tela inicial com os botões Criar minha rota e Ver demonstração](docs/img/home.png)
 
 ## Como funciona
 
